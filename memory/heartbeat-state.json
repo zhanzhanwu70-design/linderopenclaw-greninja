@@ -1,0 +1,20 @@
+{
+  "lastChecks": {
+    "context": 1796193354,
+    "gitStatus": 1796193354,
+    "automationRuns": 1796193354,
+    "backupSnapshot": 1796193354,
+    "blockers": 1796193354
+  },
+  "lastHeartbeatRunAt": "2026-12-02T06:35Z",
+  "notes": [
+    "4/50 recent runs = 'cron: job execution timed out' at 600s (2026-12-01T07:24Z, 12:24Z, 21:24Z, 21:35Z) — reported to user 2026-12-02 09:12 local; no new timeouts since",
+    "HEARTBEAT.md checklist created 2026-12-02 09:12 local; runs clean (01:12Z run status=ok, 103s)",
+    "2026-12-02 09:42 run: workspace clean (only normal dreaming output + prior run artifacts), backups current through 2026-12-01T08:00Z, no new errors, no blockers -> quiet",
+    "2026-12-02 10:12 run: workspace clean (expected files only), backups current through 2026-12-01T08:00Z, last two heartbeat runs status=ok (103s, 27s), no new errors, no blockers -> quiet",
+    "2026-12-02 13:25 local: 5 consecutive cron failures (model not found, 10:42-12:24 local); agent model resolves fine; owner must fix cron model binding + Discord delivery target; reported once",
+    "2026-12-02 13:54 local: 05:24Z run status=ok (117s) - model-not-found streak cleared, consecutiveErrors=0; only open defect remains the Discord delivery target (not-delivered); already reported once, staying quiet",
+    "2026-12-02 14:24 local: last two runs ok (05:24Z 117s, 05:54Z 27s), no new errors, delivery still not-delivered (known), backups current (next due 2026-12-02T08:00Z), workspace changes = expected only -> quiet",
+    "2026-12-02 14:35 local: last 3 runs ok (117s/27s/27s), no new errors, delivery still not-delivered (known), backups current (next snapshot due 2026-12-02T08:00Z), workspace changes = expected only -> quiet"
+  ]
+}
