@@ -24,5 +24,8 @@ Routine checklist for the `heartbeat-greninja` cron job (every 30 min).
 
 
 ## Known failure modes
-- **'This model was not found'** in run status = the cron job model binding cannot be resolved. Agent model minimax-portal/MiniMax-M3 is known-good; check the job model override or gateway default. Reported to owner 2026-12-02 13:25 local - do not repeat every run; re-report only if consecutiveErrors grows or a new class appears.
+- **'This model was not found'** in run status = model binding cannot be resolved. CONFIRMED root cause 2026-12-02 18:51: minimax-portal provider catalog lost MiniMax-M3 (only M2.7 and M2.7-highspeed remain), minimax provider catalog is empty, yet all 9 agents plus defaults still point at minimax-portal/MiniMax-M3 with fallback#1 minimax/MiniMax-M3 also unresolvable. Fix = owner edits openclaw.json (primary/fallbacks/agent entries to a resolvable id, or re-add MiniMax-M3 to the provider). Read the config before re-diagnosing. Agent model minimax-portal/MiniMax-M3 is known-good; check the job model override or gateway default. Reported to owner 2026-12-02 13:25 local - do not repeat every run; re-report only if consecutiveErrors grows or a new class appears.
 - **'Discord recipient is required'** = job delivery (announce / channel 'last') resolves to Discord with no target, so announcements are never delivered. Same one-time-report rule.
+
+
+- **429 'Token Plan usage limit reached'** = the MiniMax account quota is exhausted; both minimax-portal and minimax providers return it, so every agent is down until the owner upgrades the token plan / buys credits or repoints the agents to another provider. Seen 2026-12-02 11:55Z-14:25Z - alerted owner once, do not repeat each run.

@@ -1,1 +1,48 @@
 [greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L826] Assistant: pong
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L881] Assistant: Heartbeat 09:12 — one item worth your attention: - **Heartbeat cron timeouts:** 4 of the last 50 runs died at the 600s limit ("cron: job execution timed out") — 2026-12-01 at 07:24Z, 12:24Z, 21:24Z and 21:35Z. The other 46 are the normal `skipped: no-route` quie
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L920] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L926] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L929] User: Automation "heartbeat-greninja" failed Cause: unknown
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L937] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L943] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L950] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L956] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L963] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L969] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L976] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L982] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1027] Assistant: **Heartbeat is broken — owner action needed (can't self-fix from an unattended run).** **What broke** - 5 consecutive cron runs failed (today 10:42, 11:12, 11:24, 11:54, 12:24 local), all with: `⚠️ This model was not found. Choose another model in the OpenClaw 
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1027] Assistant: `lastDelivered: false` even on the successful 01:12Z/01:42Z/02:12Z runs. Announcements have not been landing in that channel at all. **Why I didn't fix it** - `gateway` / `openclaw` config tools: owner-authority gated for this unattended run ("not started by th
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1027] Assistant: landing as `not-delivered`. **Already done:** incident + diagnosis written to `memory/2026-12-02.md` and `memory/heartbeat-state.json`; `HEARTBEAT.md` gained a "Known failure modes" section so these two signatures are recognized instead of re-diagnosed. This wo
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1081] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1087] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1090] User: Automation "heartbeat-greninja" failed Cause: unknown
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1100] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1106] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1113] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1119] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1126] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1132] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1139] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1145] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1152] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1158] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1201] Assistant: **Root cause found — your model catalog and the agent config are out of sync.** `~/.openclaw/openclaw.json` (mtime 18:47 today, i.e. you were editing it 4 minutes before the model handoff at 18:51): - `models.providers.minimax-portal` now lists only `MiniMax-M2
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1201] Assistant: fallback #1 both fail to resolve → `⚠️ This model was not found`; only fallback #2 resolves, which is exactly why some runs succeed (13:24–14:35 local) and why the session just switched to a fallback model. **Failures today:** 10:42–12:24 local (5) + 14:54–17:5
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1201] Assistant: `minimax-portal/MiniMax-M2.7-highspeed`. 4. Optional: populate `models.providers.minimax.models` (currently `[]`) and prune stale alias entries in `agents.defaults.models` (`minimax/MiniMax-M3`, `minimax-portal/MiniMax-M3`, `minimax/MiniMax-M2.7*`, `openai/gpt-
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1201] Assistant: `memory/heartbeat-state.json`, and `HEARTBEAT.md` — the next run will check the config instead of re-diagnosing from scratch.
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1221] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1227] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1237] User: Automation "heartbeat-greninja" failed Cause: unknown
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1247] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1253] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1267] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1273] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1287] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1293] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1307] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1313] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1327] Assistant: Model switched from minimax-portal/MiniMax-M3 to minimax/MiniMax-M3 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1333] Assistant: Model switched from minimax/MiniMax-M3 to minimax-portal/MiniMax-M2.7 (rate_limit).
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1364] Assistant: **New failure class — the MiniMax quota is exhausted, so every agent is down.** Runs at 19:55, 20:24, 20:54, 21:24, 22:25 local all failed with: `Auto-compaction failed before the next model request: All models failed (2): minimax-portal/MiniMax-M2.7: 429 — Tok
+[greninja/sessions/greninja/b9b82207-9ecc-4539-b8f3-738ea7207531#L1364] Assistant: entries to a non-Minimax id that exists in a provider catalog (`openai/gpt-5.5`, `openai/gpt-5.4-mini` are configured; I haven't verified their quota). 2. **Model ids:** `openclaw.json` is still at mtime 18:47 — the `minimax-portal/MiniMax-M3` → resolvable-id c

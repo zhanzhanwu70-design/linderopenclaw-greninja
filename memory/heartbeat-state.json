@@ -1,20 +1,20 @@
 {
   "lastChecks": {
-    "context": 1796193354,
-    "gitStatus": 1796193354,
-    "automationRuns": 1796193354,
-    "backupSnapshot": 1796193354,
-    "blockers": 1796193354
+    "context": 1796283276,
+    "gitStatus": 1796283276,
+    "automationRuns": 1796283276,
+    "backupSnapshot": 1796283276,
+    "blockers": 1796283276
   },
-  "lastHeartbeatRunAt": "2026-12-02T06:35Z",
+  "lastHeartbeatRunAt": "2026-12-03T07:24Z",
   "notes": [
-    "4/50 recent runs = 'cron: job execution timed out' at 600s (2026-12-01T07:24Z, 12:24Z, 21:24Z, 21:35Z) — reported to user 2026-12-02 09:12 local; no new timeouts since",
-    "HEARTBEAT.md checklist created 2026-12-02 09:12 local; runs clean (01:12Z run status=ok, 103s)",
-    "2026-12-02 09:42 run: workspace clean (only normal dreaming output + prior run artifacts), backups current through 2026-12-01T08:00Z, no new errors, no blockers -> quiet",
-    "2026-12-02 10:12 run: workspace clean (expected files only), backups current through 2026-12-01T08:00Z, last two heartbeat runs status=ok (103s, 27s), no new errors, no blockers -> quiet",
-    "2026-12-02 13:25 local: 5 consecutive cron failures (model not found, 10:42-12:24 local); agent model resolves fine; owner must fix cron model binding + Discord delivery target; reported once",
-    "2026-12-02 13:54 local: 05:24Z run status=ok (117s) - model-not-found streak cleared, consecutiveErrors=0; only open defect remains the Discord delivery target (not-delivered); already reported once, staying quiet",
-    "2026-12-02 14:24 local: last two runs ok (05:24Z 117s, 05:54Z 27s), no new errors, delivery still not-delivered (known), backups current (next due 2026-12-02T08:00Z), workspace changes = expected only -> quiet",
-    "2026-12-02 14:35 local: last 3 runs ok (117s/27s/27s), no new errors, delivery still not-delivered (known), backups current (next snapshot due 2026-12-02T08:00Z), workspace changes = expected only -> quiet"
+    "2026-12-03 11:54 local: unchanged. Fleet 9 error / 22 ok / 1 running of 38, identical error set to 11:24. Provider failures continue on both minimax-portal and minimax: socket resets at 11:44:28, 11:44:41, 11:47:58 on MiniMax-M3 and MiniMax-M2.7. Same failure class, no scope change, no recovery.",
+    "2026-12-03 12:24 local: unchanged. Fleet 9 error / 21 ok / 2 running of 38, identical error set to 11:24 and 11:54. Provider failures continue on both minimax and minimax-portal across MiniMax-M3 and MiniMax-M2.7 at 12:20-12:26. Same failure class, no scope change, no recovery.",
+    "2026-12-03 12:54 local: partial recovery, 9 -> 8 error of 38. heartbeat-celesteela recovered to ok. Fleet 8 error / 22 ok / 2 running. Remaining failures: PTCGP Meta Analysis, 每日資安建議, 每日 LLM Wiki 巡讀與擴寫, 每日 Agent x 軟體開發潮流研究, rowlet-ut-vpc-maintenance-noon, 每日論文討論, 晨間情報 pipeline, 群體智能架構研究. Provider still failing on both minimax and minimax-portal at 12:42-12:53 across MiniMax-M3 and MiniMax-M2.7 (socket resets 31-40s, idle timeouts ~119s). Outage itself has NOT ended - 8 jobs remain broken.",
+    "2026-12-03 13:24 local: scope grew again, 8 -> 9 error of 38. heartbeat-celesteela flipped back to error after its 12:54 recovery - recoveries are not holding. Fleet 9 error / 20 ok / 3 running. Provider failures on both minimax and minimax-portal at 13:20-13:26, MiniMax-M2.7 and MiniMax-M3 both hit, socket resets 26-40s plus idle timeouts.",
+    "2026-12-03 13:54 local: unchanged. Fleet 9 error / 21 ok / 2 running of 38, identical error set to 13:24. Provider still failing on both minimax and minimax-portal at 13:47-13:54: 502 responses (13:47:00, 13:54:50 on minimax/MiniMax-M3) plus socket resets 27-40s and idle timeouts on minimax-portal/MiniMax-M2.7. Same failure class, no scope change, no recovery.",
+    "2026-12-03 14:24 local: net scope unchanged at 9 error of 38 (9 error / 22 ok / 3 running), but error-set membership churned again - heartbeat-celesteela recovered, heartbeat-roaringmoon newly failed. Confirms individual job results are flipping on provider luck rather than the edge healing. Provider still failing on both minimax and minimax-portal at 14:22-14:26 across MiniMax-M3 and MiniMax-M2.7: 503 responses, socket resets 42-45s, idle timeouts. Outage ~12h since 06:24.",
+    "2026-12-03 14:54 local: net scope unchanged at 9 error / 22 ok / 3 running of 38; error set churned again in the same way (heartbeat-celesteela back to error, heartbeat-roaringmoon recovered). Provider failing on both minimax and minimax-portal at 14:50-14:55 across MiniMax-M3 and MiniMax-M2.7 - 503 responses (14:53:35, 14:53:53), socket resets 30-52s, idle timeouts. Same failure class, same scope, no new class and no scope growth, so kept quiet per rules.",
+    "2026-12-03 15:24 local: unchanged. Fleet 9 error / 22 ok / 3 running of 38, identical error set to 14:54 (heartbeat-celesteela, PTCGP Meta Analysis, 每日資安建議, 每日 LLM Wiki 巡讀與擴寫, 每日 Agent x 軟體開發潮流研究, rowlet-ut-vpc-maintenance-noon, 每日論文討論, 晨間情報 pipeline, 群體智能架構研究). Only one provider error logged in window: minimax/MiniMax-M2.7 socket reset at 15:14. Provider still degraded, no new class, no scope change."
   ]
 }
